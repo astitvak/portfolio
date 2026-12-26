@@ -18,27 +18,31 @@ const projects = [
 const education = [
   {
     degree: 'B.Tech. in Mechanical Engineering, Minor in AI and ML',
-    institution: 'National Institute Of Technology Delhi',
-    period: '2022 - 2026',
-    description: 'CGPA: 8.39/10',
-  }
+    institution: 'National Institute of Technology Delhi',
+    period: 'Nov 2022 - June 2026',
+    description: 'CGPA: 8.39/10. Minor taken with Computer Science Engineering, Aug 2024 - June 2026.',
+  },
+  { degree: 'Intermediate', institution: 'UP Board', period: '2019 - 2021' },
+  { degree: 'High School', institution: 'UP Board', period: '2019' }
 ];
 
 const experience = [
   {
     role: 'Management Trainee, PMO',
-    company: 'M3M India',
-    period: 'Present',
+    company: 'M3M India Private Limited, Noida',
+    period: 'June 2026 - Present',
     description: [
+      'Working on AI transformation within the Project Management Office.',
+      'Supporting business operations through project tracking and reporting.',
       'Building experience in project tracking, management reporting and cross-functional coordination.',
-      'Exploring ways to bring AI and automation into everyday corporate workflows.'
+      'Bringing AI and automation into everyday corporate workflows.'
     ],
-    tech: ['Project Management', 'Reporting', 'AI & Automation']
+    tech: ['AI Transformation', 'Project Management', 'Reporting']
   },
   {
     role: 'Intern, Sourcing & Procurement',
     company: 'GE Vernova, Noida, Uttar Pradesh, India',
-    period: 'From Jan 2026',
+    period: 'Jan 2026 - June 2026',
     description: [
       'Supporting sourcing and procurement operations by assisting with purchase order processing, vendor onboarding, ARC activities, and ERP data updates.',
       'Coordinated with vendors and cross-functional teams to track order status, resolve routine issues, and support on-time fulfilment.'
@@ -52,6 +56,7 @@ const experience = [
     description: [
       'Developed a Python script for analysing candlestick patterns and key indicators (MACD, EMA, RSI).',
       'Visualised financial market data in Power BI.',
+      'Studied securities market architecture, with an industrial visit and project work.',
       'Learned and applied Technical analysis and fundamental analysis on securities market data.'
     ],
     tech: ['Python', 'Data Analysis', 'Finance']
@@ -71,7 +76,7 @@ const experience = [
 const skills = [
   {
     category: 'Tools',
-    items: ['Excel', 'Power BI', 'SAP', 'SSP Jagger', 'EYTC']
+    items: ['Microsoft Project', 'Claude Cowork', 'Excel', 'Power BI', 'SAP', 'SSP Jagger', 'EYTC']
   },
   {
     category: 'Procurement & Sourcing',
@@ -83,7 +88,7 @@ const skills = [
   },
   {
     category: 'Core Strengths',
-    items: ['Communication', 'Cross-functional coordination', 'Problem-solving', 'Attention to detail', 'Ownership mindset']
+    items: ['Project management', 'Communication', 'Cross-functional coordination', 'Problem-solving', 'Attention to detail', 'Ownership mindset']
   }
 ];
 
@@ -109,10 +114,10 @@ export default function App() {
               Astitva
             </h1>
             <h2 className="text-4xl md:text-6xl font-bold font-display text-slate mb-6 tracking-tight">
-              Turning AI into real business value.
+              AI Transformation & Business Automation
             </h2>
             <p className="max-w-2xl text-lg text-slate mb-10 leading-[1.6]">
-              Management Trainee in the <span className="text-aquamarine">Project Management Office at M3M India</span>. Mechanical engineer from NIT Delhi with a minor in AI &amp; ML, working where AI, project management and business operations meet.
+              Management Trainee in the <span className="text-aquamarine">Project Management Office at M3M India Private Limited</span>, working on AI transformation.
             </p>
             <div className="flex items-center gap-6 mt-2">
               <a href="#contact" className="bg-gold text-navy font-medium px-8 py-4 rounded transition-all duration-300 hover:bg-gold/90 hover:-translate-y-1 shadow-ambient hover:shadow-ambient-hover inline-block">
@@ -134,10 +139,7 @@ export default function App() {
           <div className="grid md:grid-cols-2 gap-12">
             <div>
               <p className="mb-4 leading-[1.6]">
-                I am a Management Trainee in the PMO at M3M India and a Mechanical Engineering graduate of NIT Delhi. I care about moving AI beyond experiments into automation, better decisions and smoother workflows.
-              </p>
-              <p className="mb-4 leading-[1.6]">
-                Previously I worked in sourcing and procurement at GE Vernova, built market analysis tools at NISM, and trained in power plant operations at NTPC.
+                I am a Management Trainee in the Project Management Office at M3M India Private Limited, where I work on AI transformation. A Mechanical Engineering graduate of NIT Delhi with a minor in AI and Machine Learning, I bring experience in procurement, data analysis and industrial operations from GE Vernova, NISM and NTPC.
               </p>
             </div>
             <div className="relative group mx-auto w-3/4 md:w-full max-w-[300px]">
@@ -233,6 +235,23 @@ export default function App() {
               </motion.div>
             ))}
           </div>
+        </section>
+
+        <section id="leadership" className="py-20">
+          <h2 className="text-3xl font-bold mb-10">Leadership</h2>
+          <div className="bg-surface rounded p-8 transition-transform hover:-translate-y-1">
+            <h3 className="text-xl font-bold">General Secretary</h3>
+            <div className="text-gold">FinVision Club, NIT Delhi</div>
+          </div>
+        </section>
+
+        <section id="certifications" className="py-20">
+          <h2 className="text-3xl font-bold mb-10">Certifications & Languages</h2>
+          <ul className="grid md:grid-cols-2 gap-4">
+            {['Introduction to Prompt Engineering for Generative AI', 'Tax Planning for Salaried Employees', 'CDAC', '3D Printing', 'German (Elementary)'].map((c) => (
+              <li key={c} className="bg-surface rounded p-5 text-lightest transition-transform hover:-translate-y-1">{c}</li>
+            ))}
+          </ul>
         </section>
 
         {/* Skills */}

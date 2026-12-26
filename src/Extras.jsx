@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion, useScroll } from 'framer-motion';
 
-const links = ['About', 'Now', 'Focus', 'Education', 'Experience', 'Skills', 'Work', 'Contact'];
+const links = ['About', 'Now', 'Focus', 'Education', 'Experience', 'Leadership', 'Certifications', 'Skills', 'Work', 'Contact'];
 
 export function NavBar() {
   const [open, setOpen] = useState(false);
@@ -31,12 +31,12 @@ export function NavBar() {
     <header className="fixed top-0 w-full z-50 bg-navy/90 backdrop-blur border-b border-surface">
       <nav className="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
         <a href="#" className="text-gold font-display font-bold text-xl">Astitva.Engineer</a>
-        <div className="hidden lg:flex gap-6 text-sm uppercase tracking-widest">{items}</div>
-        <button className="lg:hidden text-gold font-mono" aria-expanded={open} onClick={() => setOpen(!open)}>
+        <div className="hidden xl:flex gap-4 text-sm uppercase tracking-widest">{items}</div>
+        <button className="xl:hidden text-gold font-mono" aria-expanded={open} onClick={() => setOpen(!open)}>
           {open ? 'Close' : 'Menu'}
         </button>
       </nav>
-      {open && <div className="lg:hidden flex flex-col gap-4 px-6 pb-6 uppercase text-sm">{items}</div>}
+      {open && <div className="xl:hidden flex flex-col gap-4 px-6 pb-6 uppercase text-sm">{items}</div>}
       <motion.div className="h-[2px] bg-gold origin-left" style={{ scaleX: scrollYProgress }} />
     </header>
   );
@@ -46,7 +46,7 @@ const Title = ({ children }) => <h2 className="text-3xl font-bold mb-10">{childr
 
 export function Now() {
   const cards = [
-    ['Working on', 'Project tracking and management reporting at M3M India.'],
+    ['Working on', 'AI transformation in the Project Management Office at M3M India.'],
     ['Exploring', 'Generative AI and automation for everyday business workflows.'],
     ['Open to', 'Conversations on AI transformation, strategy and project management.'],
   ];
