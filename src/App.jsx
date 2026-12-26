@@ -1,20 +1,17 @@
 import React, { useEffect, useState } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import { NavBar, FocusAreas, Now } from './Extras.jsx';
 
 const projects = [
   {
     title: 'AI-Driven Procurement Decision System',
     description: 'Developed an end-to-end ML-based procurement pipeline using 10,000+ records, achieving R² 0.985 across Linear Regression, Random Forest, and XGBoost models. Built a supplier performance management tool using weighted KPIs, and created a Streamlit dashboard for real-time predictions and vendor evaluation.',
     tech: ['Python', 'XGBoost', 'Scikit-learn', 'Streamlit', 'Pandas'],
-    link: '#',
-    github: '#'
   },
   {
     title: 'Automated Vegetable Transplanter',
     description: 'Developed an automated vegetable transplanter for the SAEINDIA Tifan\'25 competition to address manual farming inefficiencies. Features include a gantry-based pickup system, a digging mechanism for precise sapling placement, and an optimal soil covering system.',
     tech: ['Arduino', 'Servo Motor', 'Mechanical Design', 'Automation'],
-    link: '#',
-    github: '#'
   }
 ];
 
@@ -29,9 +26,19 @@ const education = [
 
 const experience = [
   {
-    role: 'Intern',
+    role: 'Management Trainee, PMO',
+    company: 'M3M India',
+    period: 'Present',
+    description: [
+      'Building experience in project tracking, management reporting and cross-functional coordination.',
+      'Exploring ways to bring AI and automation into everyday corporate workflows.'
+    ],
+    tech: ['Project Management', 'Reporting', 'AI & Automation']
+  },
+  {
+    role: 'Intern, Sourcing & Procurement',
     company: 'GE Vernova, Noida, Uttar Pradesh, India',
-    period: 'Jan 2026 - Conti.',
+    period: 'From Jan 2026',
     description: [
       'Supporting sourcing and procurement operations by assisting with purchase order processing, vendor onboarding, ARC activities, and ERP data updates.',
       'Coordinated with vendors and cross-functional teams to track order status, resolve routine issues, and support on-time fulfilment.'
@@ -44,6 +51,7 @@ const experience = [
     period: 'June 2025 - July 2025',
     description: [
       'Developed a Python script for analysing candlestick patterns and key indicators (MACD, EMA, RSI).',
+      'Visualised financial market data in Power BI.',
       'Learned and applied Technical analysis and fundamental analysis on securities market data.'
     ],
     tech: ['Python', 'Data Analysis', 'Finance']
@@ -85,20 +93,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-navy font-sans text-slate selection:bg-gold selection:text-navy">
-      {/* Navigation */}
-      <header className="fixed top-0 w-full z-50 bg-navy/80 backdrop-blur-[10px] border-b border-surface">
-        <nav className="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
-          <div className="text-gold font-display font-bold text-xl tracking-tighter">Astitva.Engineer</div>
-          <div className="hidden md:flex gap-8 text-[14px] font-medium tracking-[0.1em] uppercase">
-            {['About', 'Education', 'Experience', 'Skills', 'Work', 'Contact'].map((item) => (
-              <a key={item} href={`#${item.toLowerCase()}`} className="text-lightest hover:text-gold relative group transition-colors duration-300">
-                {item}
-                <span className="absolute -bottom-1 left-1/2 w-0 h-[1px] bg-gold transition-all duration-300 group-hover:w-full group-hover:left-0"></span>
-              </a>
-            ))}
-          </div>
-        </nav>
-      </header>
+      <NavBar />
 
       <main className="max-w-[1200px] mx-auto px-6">
         {/* Hero Section */}
@@ -114,10 +109,10 @@ export default function App() {
               Astitva
             </h1>
             <h2 className="text-4xl md:text-6xl font-bold font-display text-slate mb-6 tracking-tight">
-              Driving Procurement & Supply Chain Excellence.
+              Turning AI into real business value.
             </h2>
             <p className="max-w-2xl text-lg text-slate mb-10 leading-[1.6]">
-              A proactive and analytical <span className="text-aquamarine">supply chain and procurement professional</span> with exposure to sourcing operations, vendor management, purchase order execution, and ERP systems. Currently pursuing Mechanical Engineering with a Minor in AI and ML, with a strong interest in improving procurement efficiency, supplier performance, and fulfilment outcomes through data-driven execution.
+              Management Trainee in the <span className="text-aquamarine">Project Management Office at M3M India</span>. Mechanical engineer from NIT Delhi with a minor in AI &amp; ML, working where AI, project management and business operations meet.
             </p>
             <div className="flex items-center gap-6 mt-2">
               <a href="#contact" className="bg-gold text-navy font-medium px-8 py-4 rounded transition-all duration-300 hover:bg-gold/90 hover:-translate-y-1 shadow-ambient hover:shadow-ambient-hover inline-block">
@@ -139,10 +134,10 @@ export default function App() {
           <div className="grid md:grid-cols-2 gap-12">
             <div>
               <p className="mb-4 leading-[1.6]">
-                I am a Mechanical Engineering graduate from National Institute of Technology Delhi with interests in procurement, supply chain management, manufacturing operations, and AI-driven analytics. Currently interning at GE Vernova in sourcing and procurement operations, I have experience in purchase order processing, vendor coordination, ERP systems, and supply chain workflows.
+                I am a Management Trainee in the PMO at M3M India and a Mechanical Engineering graduate of NIT Delhi. I care about moving AI beyond experiments into automation, better decisions and smoother workflows.
               </p>
               <p className="mb-4 leading-[1.6]">
-                I have also gained industrial exposure through training at NTPC and developed an AI-Driven Procurement Decision System using machine learning models to support supplier evaluation and procurement decision-making. I am passionate about combining engineering knowledge with data-driven problem solving to improve operational efficiency and supply chain performance.
+                Previously I worked in sourcing and procurement at GE Vernova, built market analysis tools at NISM, and trained in power plant operations at NTPC.
               </p>
             </div>
             <div className="relative group mx-auto w-3/4 md:w-full max-w-[300px]">
@@ -154,6 +149,9 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        <Now />
+        <FocusAreas />
 
         {/* Education */}
         <section id="education" className="py-[120px]">
@@ -290,14 +288,6 @@ export default function App() {
                     <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" className="w-10 h-10 text-gold">
                       <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
                     </svg>
-                    <div className="flex gap-4">
-                      <a href={project.github} className="text-slate hover:text-gold transition-colors">
-                        <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5"><title>GitHub</title><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                      </a>
-                      <a href={project.link} className="text-slate hover:text-gold transition-colors">
-                        <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5"><title>External Link</title><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                      </a>
-                    </div>
                   </div>
                   <h3 className="text-2xl font-display font-bold text-lightest mb-3 group-hover:text-gold transition-colors">{project.title}</h3>
                   <p className="text-slate mb-6 text-[15px] leading-[1.6]">
@@ -322,6 +312,7 @@ export default function App() {
             Whether you have a question, want to discuss a project, or just want to say hi, my inbox is always open. I'll try my best to get back to you!
           </p>
           <form action="https://api.web3forms.com/submit" method="POST" className="flex flex-col gap-6 text-left">
+            <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" />
             <input type="hidden" name="access_key" value="4bd885e9-1e2f-4118-aa19-651711c88164" />
             <div className="grid md:grid-cols-2 gap-6">
               <div className="flex flex-col gap-2">
