@@ -139,10 +139,42 @@ export default function App() {
           <div className="grid md:grid-cols-2 gap-12">
             <div>
               <p className="mb-4 leading-[1.6]">
-                I am a Mechanical Engineering graduate from National Institute of Technology Delhi with interests in procurement, supply chain management, manufacturing operations, and AI-driven analytics. Currently interning at GE Vernova in sourcing and procurement operations, I have experience in purchase order processing, vendor coordination, ERP systems, and supply chain workflows.
+                I am a Management Trainee in the Project Management Office (PMO) at M3M India and a Mechanical Engineering graduate from NIT Delhi with a Minor in Artificial Intelligence &amp; Machine Learning.
               </p>
               <p className="mb-4 leading-[1.6]">
-                I have also gained industrial exposure through training at NTPC and developed an AI-Driven Procurement Decision System using machine learning models to support supplier evaluation and procurement decision-making. I am passionate about combining engineering knowledge with data-driven problem solving to improve operational efficiency and supply chain performance.
+                I am particularly interested in how artificial intelligence can move beyond experimentation and create real business value through intelligent automation, streamlined workflows, enhanced decision-making, and operational efficiency. My professional interests lie at the intersection of AI transformation, project management, and business operations.
+              </p>
+              <p className="mb-4 leading-[1.6]">
+                At M3M India, I am building experience in project tracking, management reporting, cross-functional coordination, and business operations while exploring opportunities to integrate AI and automation into everyday corporate workflows.
+              </p>
+              <p className="mb-4 leading-[1.6]">
+                Previously, at GE Vernova, I worked in sourcing and procurement, gaining hands-on exposure to vendor onboarding, ARC negotiations, purchase order management, ERP systems, and supplier coordination.
+              </p>
+              <p className="mb-4 leading-[1.6]">
+                During my internship at the National Institute of Securities Markets (NISM), I developed analytical tools using Python and visualized financial market data through Power BI. My industrial training at NTPC also provided exposure to large-scale engineering systems, plant operations, and maintenance practices.
+              </p>
+              <p className="mb-4 leading-[1.6]">
+                I am driven by curiosity and continuous learning, and by the desire to bridge technology and business by turning emerging AI capabilities into practical, scalable solutions.
+              </p>
+              <p className="mb-3 font-medium text-lightest">Key areas of interest:</p>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-[15px]">
+                {[
+                  'AI Transformation & Intelligent Automation',
+                  'Generative AI & Business Applications',
+                  'Project Management & PMO',
+                  'Business Transformation & Process Improvement',
+                  'Data Analytics & Decision-Making',
+                  'Procurement & Supply Chain Transformation',
+                  'Engineering & Technology-driven Operations'
+                ].map((item) => (
+                  <li key={item} className="flex gap-2">
+                    <span className="text-gold">•</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-5 leading-[1.6]">
+                Always open to connecting with professionals working in AI transformation, business strategy, project management, automation, and technology-driven innovation.
               </p>
             </div>
             <div className="relative group mx-auto w-3/4 md:w-full max-w-[300px]">
